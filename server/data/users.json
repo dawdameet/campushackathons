@@ -18,5 +18,15 @@
     "sapId": "60017240004",
     "collegeId": "DJSCE01",
     "createdAt": "2026-02-17T16:51:11.956Z"
+  },
+  {
+    "id": "mlqup46vjfyi4sfbz",
+    "name": "TechCode",
+    "email": "meetdawda01@gmail.com",
+    "password": "6338633477484@Meet",
+    "role": "club",
+    "sapId": "",
+    "collegeId": "DJSCE01",
+    "createdAt": "2026-02-17T17:02:00.055Z"
   }
 ]

@@ -1,146 +1,171 @@
 [
-    {
-        "id": "evt001",
-        "clubId": "club001",
-        "clubName": "TechNova",
-        "title": "HackFusion 2026",
-        "type": "Hackathon",
-        "description": "A 24-hour hackathon bringing together the brightest minds to solve real-world problems. Build innovative solutions with cutting-edge technology. Prizes worth ₹50,000!",
-        "dateStart": "2026-03-15T09:00:00.000Z",
-        "dateEnd": "2026-03-16T09:00:00.000Z",
-        "venue": "Main Auditorium, Block A",
-        "requirements": [
-            "Resume"
-        ],
-        "approvalMode": "manual",
-        "teamRules": {
-            "enabled": true,
-            "minSize": 2,
-            "maxSize": 4
-        },
-        "category": "Technical",
-        "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=800",
-        "maxParticipants": 200,
-        "currentParticipants": 45,
-        "createdAt": "2026-02-01T00:00:00.000Z"
+  {
+    "id": "evt001",
+    "clubId": "club001",
+    "clubName": "TechNova",
+    "title": "HackFusion 2026",
+    "type": "Hackathon",
+    "description": "A 24-hour hackathon bringing together the brightest minds to solve real-world problems. Build innovative solutions with cutting-edge technology. Prizes worth ₹50,000!",
+    "dateStart": "2026-03-15T09:00:00.000Z",
+    "dateEnd": "2026-03-16T09:00:00.000Z",
+    "venue": "Main Auditorium, Block A",
+    "requirements": [
+      "Resume"
+    ],
+    "approvalMode": "manual",
+    "teamRules": {
+      "enabled": true,
+      "minSize": 2,
+      "maxSize": 4
     },
-    {
-        "id": "evt002",
-        "clubId": "club002",
-        "clubName": "CulturaVibe",
-        "title": "Rhythm & Blues Night",
-        "type": "Non-Technical",
-        "description": "An evening of soulful music performances featuring college bands, solo artists, and surprise guest performers. Open mic slots available!",
-        "dateStart": "2026-03-01T18:00:00.000Z",
-        "dateEnd": "2026-03-01T22:00:00.000Z",
-        "venue": "Open Air Theatre",
-        "requirements": [],
-        "approvalMode": "auto",
-        "teamRules": {
-            "enabled": false,
-            "minSize": 1,
-            "maxSize": 1
-        },
-        "category": "Cultural",
-        "image": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800",
-        "maxParticipants": 500,
-        "currentParticipants": 120,
-        "createdAt": "2026-02-05T00:00:00.000Z"
+    "category": "Technical",
+    "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=800",
+    "maxParticipants": 200,
+    "currentParticipants": 45,
+    "createdAt": "2026-02-01T00:00:00.000Z"
+  },
+  {
+    "id": "evt002",
+    "clubId": "club002",
+    "clubName": "CulturaVibe",
+    "title": "Rhythm & Blues Night",
+    "type": "Non-Technical",
+    "description": "An evening of soulful music performances featuring college bands, solo artists, and surprise guest performers. Open mic slots available!",
+    "dateStart": "2026-03-01T18:00:00.000Z",
+    "dateEnd": "2026-03-01T22:00:00.000Z",
+    "venue": "Open Air Theatre",
+    "requirements": [],
+    "approvalMode": "auto",
+    "teamRules": {
+      "enabled": false,
+      "minSize": 1,
+      "maxSize": 1
     },
-    {
-        "id": "evt003",
-        "clubId": "club001",
-        "clubName": "TechNova",
-        "title": "AI/ML Workshop Series",
-        "type": "Seminar",
-        "description": "A 3-day intensive workshop covering Machine Learning fundamentals, Neural Networks, and hands-on projects with TensorFlow and PyTorch.",
-        "dateStart": "2026-03-10T10:00:00.000Z",
-        "dateEnd": "2026-03-12T16:00:00.000Z",
-        "venue": "Computer Lab 3, Block C",
-        "requirements": [
-            "Resume"
-        ],
-        "approvalMode": "manual",
-        "teamRules": {
-            "enabled": false,
-            "minSize": 1,
-            "maxSize": 1
-        },
-        "category": "Technical",
-        "image": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800",
-        "maxParticipants": 60,
-        "currentParticipants": 35,
-        "createdAt": "2026-02-08T00:00:00.000Z"
+    "category": "Cultural",
+    "image": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800",
+    "maxParticipants": 500,
+    "currentParticipants": 120,
+    "createdAt": "2026-02-05T00:00:00.000Z"
+  },
+  {
+    "id": "evt003",
+    "clubId": "club001",
+    "clubName": "TechNova",
+    "title": "AI/ML Workshop Series",
+    "type": "Seminar",
+    "description": "A 3-day intensive workshop covering Machine Learning fundamentals, Neural Networks, and hands-on projects with TensorFlow and PyTorch.",
+    "dateStart": "2026-03-10T10:00:00.000Z",
+    "dateEnd": "2026-03-12T16:00:00.000Z",
+    "venue": "Computer Lab 3, Block C",
+    "requirements": [
+      "Resume"
+    ],
+    "approvalMode": "manual",
+    "teamRules": {
+      "enabled": false,
+      "minSize": 1,
+      "maxSize": 1
     },
-    {
-        "id": "evt004",
-        "clubId": "club003",
-        "clubName": "SportSquad",
-        "title": "Inter-Department Cricket Tournament",
-        "type": "Non-Technical",
-        "description": "Annual cricket tournament between all departments. Form your team and compete for the championship trophy!",
-        "dateStart": "2026-03-20T08:00:00.000Z",
-        "dateEnd": "2026-03-22T18:00:00.000Z",
-        "venue": "College Cricket Ground",
-        "requirements": [],
-        "approvalMode": "auto",
-        "teamRules": {
-            "enabled": true,
-            "minSize": 11,
-            "maxSize": 15
-        },
-        "category": "Sports",
-        "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=800",
-        "maxParticipants": 150,
-        "currentParticipants": 66,
-        "createdAt": "2026-02-10T00:00:00.000Z"
+    "category": "Technical",
+    "image": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800",
+    "maxParticipants": 60,
+    "currentParticipants": 35,
+    "createdAt": "2026-02-08T00:00:00.000Z"
+  },
+  {
+    "id": "evt004",
+    "clubId": "club003",
+    "clubName": "SportSquad",
+    "title": "Inter-Department Cricket Tournament",
+    "type": "Non-Technical",
+    "description": "Annual cricket tournament between all departments. Form your team and compete for the championship trophy!",
+    "dateStart": "2026-03-20T08:00:00.000Z",
+    "dateEnd": "2026-03-22T18:00:00.000Z",
+    "venue": "College Cricket Ground",
+    "requirements": [],
+    "approvalMode": "auto",
+    "teamRules": {
+      "enabled": true,
+      "minSize": 11,
+      "maxSize": 15
     },
-    {
-        "id": "evt005",
-        "clubId": "club002",
-        "clubName": "CulturaVibe",
-        "title": "Photography Walk & Exhibition",
-        "type": "Non-Technical",
-        "description": "Explore the campus through your lens! Join the photography walk followed by a curated exhibition of the best shots.",
-        "dateStart": "2026-02-28T07:00:00.000Z",
-        "dateEnd": "2026-02-28T17:00:00.000Z",
-        "venue": "Campus Grounds + Gallery Hall",
-        "requirements": [],
-        "approvalMode": "auto",
-        "teamRules": {
-            "enabled": false,
-            "minSize": 1,
-            "maxSize": 1
-        },
-        "category": "Cultural",
-        "image": "https://images.unsplash.com/photo-1452587925148-ce544e77e70d?w=800",
-        "maxParticipants": 80,
-        "currentParticipants": 28,
-        "createdAt": "2026-02-12T00:00:00.000Z"
+    "category": "Sports",
+    "image": "https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=800",
+    "maxParticipants": 150,
+    "currentParticipants": 66,
+    "createdAt": "2026-02-10T00:00:00.000Z"
+  },
+  {
+    "id": "evt005",
+    "clubId": "club002",
+    "clubName": "CulturaVibe",
+    "title": "Photography Walk & Exhibition",
+    "type": "Non-Technical",
+    "description": "Explore the campus through your lens! Join the photography walk followed by a curated exhibition of the best shots.",
+    "dateStart": "2026-02-28T07:00:00.000Z",
+    "dateEnd": "2026-02-28T17:00:00.000Z",
+    "venue": "Campus Grounds + Gallery Hall",
+    "requirements": [],
+    "approvalMode": "auto",
+    "teamRules": {
+      "enabled": false,
+      "minSize": 1,
+      "maxSize": 1
     },
-    {
-        "id": "evt006",
-        "clubId": "club001",
-        "clubName": "TechNova",
-        "title": "Cybersecurity CTF Challenge",
-        "type": "Hackathon",
-        "description": "Capture The Flag competition! Test your cybersecurity skills across cryptography, reverse engineering, web exploitation, and forensics.",
-        "dateStart": "2026-04-05T10:00:00.000Z",
-        "dateEnd": "2026-04-05T22:00:00.000Z",
-        "venue": "Network Lab, Block B",
-        "requirements": [
-            "Resume"
-        ],
-        "approvalMode": "manual",
-        "teamRules": {
-            "enabled": true,
-            "minSize": 2,
-            "maxSize": 3
-        },
-        "category": "Technical",
-        "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800",
-        "maxParticipants": 100,
-        "currentParticipants": 22,
-        "createdAt": "2026-02-14T00:00:00.000Z"
-    }
+    "category": "Cultural",
+    "image": "https://images.unsplash.com/photo-1452587925148-ce544e77e70d?w=800",
+    "maxParticipants": 80,
+    "currentParticipants": 28,
+    "createdAt": "2026-02-12T00:00:00.000Z"
+  },
+  {
+    "id": "evt006",
+    "clubId": "club001",
+    "clubName": "TechNova",
+    "title": "Cybersecurity CTF Challenge",
+    "type": "Hackathon",
+    "description": "Capture The Flag competition! Test your cybersecurity skills across cryptography, reverse engineering, web exploitation, and forensics.",
+    "dateStart": "2026-04-05T10:00:00.000Z",
+    "dateEnd": "2026-04-05T22:00:00.000Z",
+    "venue": "Network Lab, Block B",
+    "requirements": [
+      "Resume"
+    ],
+    "approvalMode": "manual",
+    "teamRules": {
+      "enabled": true,
+      "minSize": 2,
+      "maxSize": 3
+    },
+    "category": "Technical",
+    "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800",
+    "maxParticipants": 100,
+    "currentParticipants": 22,
+    "createdAt": "2026-02-14T00:00:00.000Z"
+  },
+  {
+    "id": "mlquq3asnbfggmtd4",
+    "clubId": "mlqup4gr397e2n2we",
+    "clubName": "TechCode",
+    "title": "ThisShitLit",
+    "type": "Hackathon",
+    "description": "This is a hackaton",
+    "dateStart": "2026-03-16T00:00:00.000Z",
+    "dateEnd": "2026-03-17T00:00:00.000Z",
+    "venue": "Seminar Hall",
+    "requirements": [
+      "Resume"
+    ],
+    "approvalMode": "manual",
+    "teamRules": {
+      "enabled": true,
+      "minSize": 1,
+      "maxSize": 5
+    },
+    "category": "Technical",
+    "image": "",
+    "maxParticipants": 100,
+    "currentParticipants": 0,
+    "createdAt": "2026-02-17T17:02:45.556Z"
+  }
 ]

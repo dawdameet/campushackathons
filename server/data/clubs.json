@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "id": "mlqup4gr397e2n2we",
+    "userId": "mlqup46vjfyi4sfbz",
+    "name": "TechCode",
+    "collegeId": "DJSCE01",
+    "leadSapIds": [
+      "60017240002"
+    ],
+    "logo": "",
+    "status": "approved",
+    "createdAt": "2026-02-17T17:02:00.411Z",
+    "approvedAt": "2026-02-17T17:03:38.846Z"
+  }
+]
