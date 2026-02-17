@@ -1,0 +1,22 @@
+[
+  {
+    "id": "admin001",
+    "name": "Admin",
+    "email": "admin@campus.com",
+    "password": "admin123",
+    "role": "admin",
+    "sapId": "ADMIN001",
+    "collegeId": "ADMIN",
+    "createdAt": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "mlqub844cyryzyum4",
+    "name": "Meet Dawda",
+    "email": "dawdameet6338@gmail.com",
+    "password": "6338633477484@Meet",
+    "role": "student",
+    "sapId": "60017240004",
+    "collegeId": "DJSCE01",
+    "createdAt": "2026-02-17T16:51:11.956Z"
+  }
+]
